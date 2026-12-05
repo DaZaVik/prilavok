@@ -1,6 +1,6 @@
 # Прилавок · Кабинет владельца
 
-Адаптивный веб-интерфейс для владельцев пекарен. Next.js App Router, TypeScript, Tailwind CSS, Redux Toolkit, TanStack Query / Table и Recharts. Логотип взят из `../logo.png`.
+Адаптивный веб-интерфейс для владельцев пекарен. Next.js App Router, TypeScript, Tailwind CSS, Redux Toolkit, TanStack Query / Table и Recharts. Логотип хранится в `public/logo.png`.
 
 ## Запуск
 
